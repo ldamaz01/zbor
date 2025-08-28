@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.luk.zbor</groupId>
+    <artifactId>zbor</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <name>Service zbor</name>
+    <packaging>pom</packaging>
+
+    <scm>
+        <connection>scm:git:https://git.tools.nykredit.it/scm/dev/endpointsconfig.git</connection>
+        <developerConnection>scm:git:https://git.tools.nykredit.it/scm/dev/endpointsconfig.git</developerConnection>
+        <url>https://git.tools.nykredit.it/scm/dev/endpointsconfig.git</url>
+        <tag>HEAD</tag>
+    </scm>
+
+    <properties>
+        <maven.compiler.source>11</maven.compiler.source>
+        <maven.compiler.target>11</maven.compiler.target>
+    </properties>
+</project>
